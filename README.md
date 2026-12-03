@@ -6,7 +6,7 @@ I’m a software engineering student building web apps and browser games. I like
 
 | Game | What it is | Try it / source |
 | --- | --- | --- |
-| **Rol Senin** | Acting-career simulator with auditions, role offers, on-set decisions, and a filmography. | [Web source](https://github.com/ametrix13/monster-district-online/blob/rol-senin-live/rs136-live.html) |
+| **Rol Senin** | Acting-career simulator with auditions, role offers, on-set decisions, and a filmography. | [Project repository](https://github.com/ametrix13/rol-senin) |
 | **Sahne Senin** | Career and life simulation with relationship progression and online social features. | [Play in browser](https://sahne-senin.ametrix.chatgpt.site) |
 | **Willowbrook RPG** | Cozy pixel-art town RPG about exploring the neighborhood, meeting its residents, and building friendships. | [Play in browser](https://willowbrook-rpg.ametrix.chatgpt.site) |
 | **NOVA CITY** | Real-time 3D social world where players can meet using their own avatars. | [Open in browser](https://nova-city-world.ametrix.chatgpt.site) |
