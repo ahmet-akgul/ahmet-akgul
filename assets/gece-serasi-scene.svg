@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="176" viewBox="0 0 1000 176" role="img" aria-labelledby="name scene-desc">
+<title id="name">Gece Serası — GREENHOUSE TOWER DEFENSE</title><desc id="scene-desc">A haunted glass greenhouse with drifting fog and a luminous plant.</desc>
+<defs>
+<linearGradient id="scene" x2="0" y2="1"><stop stop-color="#2e6153"/><stop offset="1" stop-color="#091b1e"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#091b1e"/><stop offset=".62" stop-color="#091b1e" stop-opacity=".96"/><stop offset="1" stop-color="#091b1e" stop-opacity="0"/></linearGradient>
+<radialGradient id="mist"><stop stop-color="#b3e195" stop-opacity=".62"/><stop offset="1" stop-color="#b3e195" stop-opacity="0"/></radialGradient>
+<linearGradient id="beam" x2="0" y2="1"><stop stop-color="#ffe4bb" stop-opacity=".48"/><stop offset="1" stop-color="#f8a983" stop-opacity=".05"/></linearGradient>
+<linearGradient id="curtain" x2="0" y2="1"><stop stop-color="#854451"/><stop offset="1" stop-color="#3b2338"/></linearGradient>
+<clipPath id="frame"><rect x="1" y="1" width="998" height="174" rx="16"/></clipPath>
+</defs>
+<style>
+.light{transform-origin:793px 18px;animation:sweep 2.2s ease-in-out 2}
+.clapper{transform-origin:4px 23px;animation:clap .85s ease .58s 2}
+.lamp,.bloom{animation:glow 2.2s ease-in-out 2}
+.dust{animation:up 4.5s ease both}
+.water{animation:ripples 1.5s ease-in-out 3}
+.flies{animation:float 2.2s ease-in-out 2}
+.fog{animation:drift 4.5s ease-in-out}
+@keyframes sweep{0%,100%{transform:rotate(0)}50%{transform:rotate(-7deg);opacity:.69}}
+@keyframes clap{0%,100%{transform:rotate(0)}40%{transform:rotate(-15deg)}}
+@keyframes glow{0%,100%{opacity:.80}50%{opacity:.43}}
+@keyframes up{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px);opacity:.6}}
+@keyframes ripples{0%,100%{transform:translateX(0);opacity:.72}50%{transform:translateX(11px);opacity:.36}}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(5px,-8px);opacity:.55}}
+@keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(36px);opacity:.53}}
+@media(prefers-reduced-motion:reduce){.light,.clapper,.lamp,.bloom,.dust,.water,.flies,.fog{animation:none}}
+</style>
+<g clip-path="url(#frame)"><rect width="1000" height="176" fill="#091b1e"/>
+<rect x="400" width="600" height="176" fill="url(#scene)"/><circle cx="815" cy="70" r="160" fill="url(#mist)"/>
+<path d="M545 176v-43l40-20 14-50 13 21 9-30 13 44 31 16 7 28 9 2v32Zm365 0v-54l36-18 17-64 8 38 13-27 4 38 12 13v73Z" fill="#173538"/>
+<path d="M713 66 779 17h104l73 50v83H713Z" fill="#19383a" stroke="#7ea488" stroke-width="2"/>
+<path d="m713 66 66-49h104l73 50Z" fill="#41675e" opacity=".67"/><path d="M714 69h241v80H714Z" fill="#2c5146"/>
+<path d="M748 68h34v77h-34Zm89 0h34v77h-34Zm77 0h18v77h-18Z" fill="#83a689" opacity=".27"/>
+<path d="m732 68 55-51m-19 51 35-51m-2 51 22-51m14 51V17m27 51-9-51m41 51-26-51m53 51-45-51M712 68h245m-245 34h245m-245 45h245m-216-79v80m30-80v80m28-80v80m27-80v80m27-80v80m28-80v80m28-80v80m24-80v80" fill="none" stroke="#8bb39b" stroke-width="1.2" stroke-opacity=".72"/>
+<path d="M816 107q0-12 12-18 14 6 14 18v41h-26Z" fill="#182f30" stroke="#8db29c" stroke-width="2"/>
+<path d="M684 151h289l27 25H655Z" fill="#152a2c"/><path d="M715 154h253m-270 10h283m-210-11-15 23m78-23 5 23m55-23 22 23" stroke="#50806c" stroke-opacity=".54"/>
+<circle class="bloom" cx="832" cy="109" r="57" fill="url(#mist)"/><circle class="bloom" cx="832" cy="113" r="16" fill="#b5ec7e" opacity=".78"/>
+<path d="M833 146v-34m0 22q-18-1-22-20 17 2 22 20m0-4q7-17 23-19-5 17-23 19" fill="#70aa72" stroke="#bce289" stroke-width="1.4"/>
+<path d="M832 103q6-9 10 0 6 5-2 11-2 8-8 4-8 3-10-5-8-6-1-11 6-7 11 1" fill="#dcf3a5" stroke="#609077" stroke-width="1.3"/><circle cx="832" cy="109" r="4" fill="#e8bf7b"/>
+<g class="fog" fill="none" stroke="#9fc6b4" stroke-linecap="round"><path d="M565 143q70-11 138 0t146 0 125 0" opacity=".24" stroke-width="8"/><path d="M614 160q95-14 186 0t192-5" opacity=".28" stroke-width="5"/><path d="M587 124q69-8 118 1t99 1" opacity=".35" stroke-width="3"/></g>
+<g transform="translate(688 172) rotate(-11) scale(1.2)"><path d="M0 0Q-24-11-18-35Q4-30 0 0Q11-26 30-28Q30-5 0 0Z" fill="#234a3f" stroke="#90b97c" stroke-opacity=".62"/><path d="M0 0q-10-19-14-26M0 0q12-11 24-22" fill="none" stroke="#a2c78c" stroke-opacity=".65"/></g><g transform="translate(965 174) rotate(17) scale(1.35)"><path d="M0 0Q-24-11-18-35Q4-30 0 0Q11-26 30-28Q30-5 0 0Z" fill="#234a3f" stroke="#90b97c" stroke-opacity=".62"/><path d="M0 0q-10-19-14-26M0 0q12-11 24-22" fill="none" stroke="#a2c78c" stroke-opacity=".65"/></g><g transform="translate(998 169) rotate(32) scale(1.5)"><path d="M0 0Q-24-11-18-35Q4-30 0 0Q11-26 30-28Q30-5 0 0Z" fill="#234a3f" stroke="#90b97c" stroke-opacity=".62"/><path d="M0 0q-10-19-14-26M0 0q12-11 24-22" fill="none" stroke="#a2c78c" stroke-opacity=".65"/></g><g transform="translate(657 177) rotate(-76) scale(0.76)"><path d="M0 0Q-24-11-18-35Q4-30 0 0Q11-26 30-28Q30-5 0 0Z" fill="#234a3f" stroke="#90b97c" stroke-opacity=".62"/><path d="M0 0q-10-19-14-26M0 0q12-11 24-22" fill="none" stroke="#a2c78c" stroke-opacity=".65"/></g>
+<g class="flies" fill="#e5f7a7"><circle cx="797" cy="102" r="2"/><circle cx="870" cy="124" r="1.5"/><circle cx="863" cy="80" r="1"/><circle cx="741" cy="89" r="1.6"/><circle cx="926" cy="119" r="2"/></g>
+<rect width="673" height="176" fill="url(#edge)"/>
+<path d="M38 31h29" stroke="#b2e5ad" stroke-width="2" opacity=".71"/>
+<g font-family="ui-sans-serif,system-ui,Arial,sans-serif">
+<text x="78" y="37" fill="#b2e5ad" font-size="16" font-weight="700" letter-spacing="2.6">03 / GREENHOUSE TOWER DEFENSE</text>
+<text x="36" y="105" fill="#fff6ec" font-size="62" font-weight="750" letter-spacing="-2.6">Gece Serası</text>
+<rect x="38" y="122" width="123" height="34" rx="5" fill="#b2e5ad" fill-opacity=".09" stroke="#b2e5ad" stroke-opacity=".47"/>
+<text x="50" y="145" fill="#b2e5ad" font-size="18" font-weight="750" letter-spacing="2">PLAY</text>
+<path d="m131 143 11-11m-10 0h10v10" fill="none" stroke="#b2e5ad" stroke-width="2" stroke-linecap="round"/>
+</g></g><rect x="1" y="1" width="998" height="174" rx="16" fill="none" stroke="#b2e5ad" stroke-opacity=".47" stroke-width="2"/></svg>

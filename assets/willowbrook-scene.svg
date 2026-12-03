@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="176" viewBox="0 0 1000 176" role="img" aria-labelledby="name scene-desc">
+<title id="name">Willowbrook RPG — COZY PIXEL-ART RPG</title><desc id="scene-desc">A riverside pixel-art town with swaying fireflies and shimmering water.</desc>
+<defs>
+<linearGradient id="scene" x2="0" y2="1"><stop stop-color="#68877c"/><stop offset="1" stop-color="#142b2e"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#142b2e"/><stop offset=".62" stop-color="#142b2e" stop-opacity=".96"/><stop offset="1" stop-color="#142b2e" stop-opacity="0"/></linearGradient>
+<radialGradient id="mist"><stop stop-color="#ffe6af" stop-opacity=".62"/><stop offset="1" stop-color="#ffe6af" stop-opacity="0"/></radialGradient>
+<linearGradient id="beam" x2="0" y2="1"><stop stop-color="#ffe4bb" stop-opacity=".48"/><stop offset="1" stop-color="#f8a983" stop-opacity=".05"/></linearGradient>
+<linearGradient id="curtain" x2="0" y2="1"><stop stop-color="#854451"/><stop offset="1" stop-color="#3b2338"/></linearGradient>
+<clipPath id="frame"><rect x="1" y="1" width="998" height="174" rx="16"/></clipPath>
+</defs>
+<style>
+.light{transform-origin:793px 18px;animation:sweep 2.2s ease-in-out 2}
+.clapper{transform-origin:4px 23px;animation:clap .85s ease .58s 2}
+.lamp,.bloom{animation:glow 2.2s ease-in-out 2}
+.dust{animation:up 4.5s ease both}
+.water{animation:ripples 1.5s ease-in-out 3}
+.flies{animation:float 2.2s ease-in-out 2}
+.fog{animation:drift 4.5s ease-in-out}
+@keyframes sweep{0%,100%{transform:rotate(0)}50%{transform:rotate(-7deg);opacity:.69}}
+@keyframes clap{0%,100%{transform:rotate(0)}40%{transform:rotate(-15deg)}}
+@keyframes glow{0%,100%{opacity:.80}50%{opacity:.43}}
+@keyframes up{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px);opacity:.6}}
+@keyframes ripples{0%,100%{transform:translateX(0);opacity:.72}50%{transform:translateX(11px);opacity:.36}}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(5px,-8px);opacity:.55}}
+@keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(36px);opacity:.53}}
+@media(prefers-reduced-motion:reduce){.light,.clapper,.lamp,.bloom,.dust,.water,.flies,.fog{animation:none}}
+</style>
+<g clip-path="url(#frame)"><rect width="1000" height="176" fill="#142b2e"/>
+<rect x="410" width="590" height="176" fill="url(#scene)"/><circle cx="859" cy="48" r="103" fill="url(#mist)"/><circle cx="854" cy="49" r="26" fill="#ffe3a2"/>
+<path d="M470 86h90V68h38V54h29V41h40v15h26v12h34v15h73v-8h57V62h31v-9h35V40h41v10h36v126H470Z" fill="#52716c"/>
+<path d="M456 108h50V94h61v-9h46V74h49v10h50v14h70v-8h53V76h31v-8h49v16h41v18h44v74H456Z" fill="#71865d"/>
+<g transform="translate(608 109) scale(0.72)" shape-rendering="crispEdges"><path d="M-3 -18h7v24h-7Z" fill="#70544d"/><path d="M-23 -17h-5v-15h8v-10h11v-7h19v6h13v13h6v14H17v8h-33v-9Z" fill="#879c67"/><path d="M-21 -31h11v-10H7v5h-8v10h-20Z" fill="#b7c180" opacity=".54"/></g><g transform="translate(643 106) scale(0.66)" shape-rendering="crispEdges"><path d="M-3 -18h7v24h-7Z" fill="#70544d"/><path d="M-23 -17h-5v-15h8v-10h11v-7h19v6h13v13h6v14H17v8h-33v-9Z" fill="#9ba66e"/><path d="M-21 -31h11v-10H7v5h-8v10h-20Z" fill="#b7c180" opacity=".54"/></g><g transform="translate(977 103) scale(1.3)" shape-rendering="crispEdges"><path d="M-3 -18h7v24h-7Z" fill="#70544d"/><path d="M-23 -17h-5v-15h8v-10h11v-7h19v6h13v13h6v14H17v8h-33v-9Z" fill="#688155"/><path d="M-21 -31h11v-10H7v5h-8v10h-20Z" fill="#b7c180" opacity=".54"/></g><g transform="translate(916 108) scale(0.8)" shape-rendering="crispEdges"><path d="M-3 -18h7v24h-7Z" fill="#70544d"/><path d="M-23 -17h-5v-15h8v-10h11v-7h19v6h13v13h6v14H17v8h-33v-9Z" fill="#9ba66e"/><path d="M-21 -31h11v-10H7v5h-8v10h-20Z" fill="#b7c180" opacity=".54"/></g>
+<path d="M440 147h83v-9h63v-10h59v-13h34v-4h52v10h44v-8h65v-12h53v15h107v60H440Z" fill="#879756"/>
+<path d="M1000 112h-43v7h-68v10h-44v6h-79v10h-37v10h58v6h89v6h124v9H664v-20h20v-12h48v-9h53v-10h70v-10h65v-10h80Z" fill="#b9bb74"/>
+<path d="M1000 116h-42v7h-67v10h-44v6h-81v10h-34v5h59v6h89v7h120v9H684v-18h37v-16h43v-7h71v-11h55v-10h64v-7h46Z" fill="#629696"/>
+<path class="water" d="M776 146h40m-11 12h70m-23-18h32m30 30h68m-40-48h18m-85 29h43m-190 14h58" stroke="#d6e3af" stroke-width="2" fill="none" opacity=".7"/>
+<g transform="translate(679 73) scale(0.8)" shape-rendering="crispEdges">
+<path d="M4 23h62v39H4Z" fill="#ecc192"/><path d="M63 24h18v38H63Z" fill="#795860"/><path d="M57 5h9v17h-9Z" fill="#8d5555"/>
+<path d="M-5 25h10v-7h9v-6h10V6h9V0h10v6h9v6h10v6h10v7h10v7H-5Z" fill="#ab6267"/>
+<path d="M-5 26h76v5H-5Z" fill="#614653"/><path d="M6 57h61v7H6Z" fill="#7f6566"/><path d="M26 41h12v21H26Z" fill="#805350"/><path d="M11 39h10v11H11zm33 0h12v11H44Z" fill="#ffe2a2"/><path d="M15 38h2v13h-2zm33 0h2v13h-2z" fill="#9e7165"/>
+<path d="M8 53h10v3H8zm37 0h14v3H45z" fill="#b57862"/></g><g transform="translate(758 51) scale(1.03)" shape-rendering="crispEdges">
+<path d="M4 23h62v39H4Z" fill="#f2ca99"/><path d="M63 24h18v38H63Z" fill="#795860"/><path d="M57 5h9v17h-9Z" fill="#8d5555"/>
+<path d="M-5 25h10v-7h9v-6h10V6h9V0h10v6h9v6h10v6h10v7h10v7H-5Z" fill="#bf7070"/>
+<path d="M-5 26h76v5H-5Z" fill="#614653"/><path d="M6 57h61v7H6Z" fill="#7f6566"/><path d="M26 41h12v21H26Z" fill="#805350"/><path d="M11 39h10v11H11zm33 0h12v11H44Z" fill="#ffe2a2"/><path d="M15 38h2v13h-2zm33 0h2v13h-2z" fill="#9e7165"/>
+<path d="M8 53h10v3H8zm37 0h14v3H45z" fill="#b57862"/></g><g transform="translate(842 67) scale(0.77)" shape-rendering="crispEdges">
+<path d="M4 23h62v39H4Z" fill="#edc496"/><path d="M63 24h18v38H63Z" fill="#795860"/><path d="M57 5h9v17h-9Z" fill="#8d5555"/>
+<path d="M-5 25h10v-7h9v-6h10V6h9V0h10v6h9v6h10v6h10v7h10v7H-5Z" fill="#9a6977"/>
+<path d="M-5 26h76v5H-5Z" fill="#614653"/><path d="M6 57h61v7H6Z" fill="#7f6566"/><path d="M26 41h12v21H26Z" fill="#805350"/><path d="M11 39h10v11H11zm33 0h12v11H44Z" fill="#ffe2a2"/><path d="M15 38h2v13h-2zm33 0h2v13h-2z" fill="#9e7165"/>
+<path d="M8 53h10v3H8zm37 0h14v3H45z" fill="#b57862"/></g><g transform="translate(912 68) scale(0.65)" shape-rendering="crispEdges">
+<path d="M4 23h62v39H4Z" fill="#e4bf87"/><path d="M63 24h18v38H63Z" fill="#795860"/><path d="M57 5h9v17h-9Z" fill="#8d5555"/>
+<path d="M-5 25h10v-7h9v-6h10V6h9V0h10v6h9v6h10v6h10v7h10v7H-5Z" fill="#ad6a72"/>
+<path d="M-5 26h76v5H-5Z" fill="#614653"/><path d="M6 57h61v7H6Z" fill="#7f6566"/><path d="M26 41h12v21H26Z" fill="#805350"/><path d="M11 39h10v11H11zm33 0h12v11H44Z" fill="#ffe2a2"/><path d="M15 38h2v13h-2zm33 0h2v13h-2z" fill="#9e7165"/>
+<path d="M8 53h10v3H8zm37 0h14v3H45z" fill="#b57862"/></g>
+<path d="M837 128h63v9h-63z" fill="#714e53"/><path d="M831 124h74v5h-74Z" fill="#e1af77"/><path d="M836 121v17m15-17v17m15-17v17m15-17v17m15-17v17" stroke="#91645a" stroke-width="2"/>
+<g transform="translate(646 152) scale(0.9)" shape-rendering="crispEdges"><path d="M-3 -18h7v24h-7Z" fill="#70544d"/><path d="M-23 -17h-5v-15h8v-10h11v-7h19v6h13v13h6v14H17v8h-33v-9Z" fill="#819d56"/><path d="M-21 -31h11v-10H7v5h-8v10h-20Z" fill="#b7c180" opacity=".54"/></g><g transform="translate(973 159) scale(0.8)" shape-rendering="crispEdges"><path d="M-3 -18h7v24h-7Z" fill="#70544d"/><path d="M-23 -17h-5v-15h8v-10h11v-7h19v6h13v13h6v14H17v8h-33v-9Z" fill="#658653"/><path d="M-21 -31h11v-10H7v5h-8v10h-20Z" fill="#b7c180" opacity=".54"/></g>
+<path d="M612 158h10v4h-10m23-1h9v2h-9m268-16h12v3h-12m47 8h9v3h-9m-89-3h10v3h-10" fill="#e3c180"/>
+<g class="flies" fill="#fff2b0"><rect x="677" y="126" width="3" height="3"/><rect x="723" y="130" width="3" height="3"/><rect x="939" y="145" width="3" height="3"/><rect x="906" y="101" width="4" height="4"/><rect x="975" y="126" width="3" height="3"/></g>
+<rect width="673" height="176" fill="url(#edge)"/>
+<path d="M38 31h29" stroke="#deed9c" stroke-width="2" opacity=".71"/>
+<g font-family="ui-sans-serif,system-ui,Arial,sans-serif">
+<text x="78" y="37" fill="#deed9c" font-size="16" font-weight="700" letter-spacing="2.6">02 / COZY PIXEL-ART RPG</text>
+<text x="36" y="105" fill="#fff6ec" font-size="62" font-weight="750" letter-spacing="-2.6">Willowbrook RPG</text>
+<rect x="38" y="122" width="123" height="34" rx="5" fill="#deed9c" fill-opacity=".09" stroke="#deed9c" stroke-opacity=".47"/>
+<text x="50" y="145" fill="#deed9c" font-size="18" font-weight="750" letter-spacing="2">PLAY</text>
+<path d="m131 143 11-11m-10 0h10v10" fill="none" stroke="#deed9c" stroke-width="2" stroke-linecap="round"/>
+</g></g><rect x="1" y="1" width="998" height="174" rx="16" fill="none" stroke="#deed9c" stroke-opacity=".47" stroke-width="2"/></svg>

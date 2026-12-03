@@ -6,11 +6,11 @@ I’m a software engineering student building web apps and browser games. I like
 
 ## Featured games
 
-[![Play Rol Senin](assets/rol-senin-card.svg)](https://rolsenin.vercel.app/)
+[![Play Rol Senin](assets/rol-senin-scene.svg)](https://rolsenin.vercel.app/)
 
-[![Play Willowbrook RPG](assets/willowbrook-card.svg)](https://willowbrook-rpg.ametrix.chatgpt.site)
+[![Play Willowbrook RPG](assets/willowbrook-scene.svg)](https://willowbrook-rpg.ametrix.chatgpt.site)
 
-[![Play Gece Serası](assets/gece-serasi-card.svg)](https://gece-serasi-ametrix.ametrix.chatgpt.site)
+[![Play Gece Serası](assets/gece-serasi-scene.svg)](https://gece-serasi-ametrix.ametrix.chatgpt.site)
 
 | Game | What it is | Try it / source |
 | --- | --- | --- |
