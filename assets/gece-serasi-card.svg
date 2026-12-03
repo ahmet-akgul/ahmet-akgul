@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="126" viewBox="0 0 1000 126" role="img" aria-labelledby="name">
+<title id="name">Gece Serası — GREENHOUSE TOWER DEFENSE</title>
+<defs><linearGradient id="bg"><stop stop-color="#142830"/><stop offset="1" stop-color="#26453e"/></linearGradient><clipPath id="clip"><rect x="1" y="1" width="998" height="124" rx="15"/></clipPath></defs>
+<style>
+.spark,.light{animation:glow 2.2s ease-in-out 2}.flap{transform-origin:5px 25px;animation:clap .9s ease .4s 2}
+@keyframes glow{0%,100%{opacity:.42}50%{opacity:.95}} @keyframes clap{0%,100%{transform:rotate(0)}40%{transform:rotate(-17deg)}}
+@media(prefers-reduced-motion:reduce){.spark,.light,.flap{animation:none}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1000" height="126" fill="url(#bg)"/><path d="M685 0h315v126H685Z" fill="#26453e"/>
+<g transform="translate(690 0)"><path d="M34 111V60l50-41h141l54 41v51Z" fill="#213d38" stroke="#6b9b84" stroke-width="3"/><path d="M35 61h242M86 20l22 40v50m115-90-22 40v50M34 110h245m-129-90v91" fill="none" stroke="#689785" stroke-width="2"/><ellipse class="light" cx="156" cy="91" rx="92" ry="27" fill="#84c981" opacity=".23"/><path d="M146 109V75m-36 32V82m92 25V83" stroke="#a9d77c" stroke-width="4"/><path d="M146 92q-32-2-29-24 23 0 29 24Zm0-3q4-22 27-27 4 24-27 27Zm-36 10q-24-3-24-20 20 1 24 20Zm92-1q4-18 24-18 0 17-24 18Z" fill="#83b971"/><path d="M88 109h141" stroke="#161f2b" stroke-width="8"/><path class="spark" d="M84 67h5v5h-5zm153 11h5v5h-5zm-70-34h5v5h-5z" fill="#dcf5a2"/></g>
+<path d="M5 20v84" stroke="#b1edd1" stroke-width="3" stroke-opacity=".74"/>
+<g font-family="ui-sans-serif,system-ui,Arial,sans-serif">
+<text x="31" y="33" fill="#b1edd1" font-size="16" font-weight="750" letter-spacing="2.1">03  /  GREENHOUSE TOWER DEFENSE</text><text x="29" y="88" fill="#fffaf5" font-size="52" font-weight="750" letter-spacing="-1.7">Gece Serası</text>
+<text x="548" y="76" fill="#b1edd1" font-size="25" font-weight="750" letter-spacing="1.5">PLAY</text>
+</g><path d="M624 74l15-15m-12 0h12v12" fill="none" stroke="#b1edd1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="1" y="1" width="998" height="124" rx="15" fill="none" stroke="#b1edd1" stroke-opacity=".46" stroke-width="2"/></svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="126" viewBox="0 0 1000 126" role="img" aria-labelledby="name">
+<title id="name">Rol Senin — ACTING-CAREER SIMULATOR</title>
+<defs><linearGradient id="bg"><stop stop-color="#2b201f"/><stop offset="1" stop-color="#50313a"/></linearGradient><clipPath id="clip"><rect x="1" y="1" width="998" height="124" rx="15"/></clipPath></defs>
+<style>
+.spark,.light{animation:glow 2.2s ease-in-out 2}.flap{transform-origin:5px 25px;animation:clap .9s ease .4s 2}
+@keyframes glow{0%,100%{opacity:.42}50%{opacity:.95}} @keyframes clap{0%,100%{transform:rotate(0)}40%{transform:rotate(-17deg)}}
+@media(prefers-reduced-motion:reduce){.spark,.light,.flap{animation:none}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1000" height="126" fill="url(#bg)"/><path d="M685 0h315v126H685Z" fill="#50313a"/>
+<g transform="translate(690 0)"><path class="light" d="M212 1 270 126H38L136 1Z" fill="#ffb38b" opacity=".19"/><path d="M5 108h302v18H5Z" fill="#241923"/><path d="M21 115h267" stroke="#e17d70" stroke-opacity=".6" stroke-width="2"/><g transform="translate(92 41)"><path d="M5 20h106v48H5Z" fill="#321d25" stroke="#ffca99" stroke-width="3"/><g class="flap"><path d="m3 14 104-17 4 19L6 32Z" fill="#ffcfaa"/><path d="m17 11 15 16m8-20 15 16m8-20 15 16m8-20 15 16" stroke="#54303a" stroke-width="6"/></g><path d="M19 48h77M19 58h54" stroke="#e48b87" stroke-width="2"/></g></g>
+<path d="M5 20v84" stroke="#ffd2a3" stroke-width="3" stroke-opacity=".74"/>
+<g font-family="ui-sans-serif,system-ui,Arial,sans-serif">
+<text x="31" y="33" fill="#ffd2a3" font-size="16" font-weight="750" letter-spacing="2.1">01  /  ACTING-CAREER SIMULATOR</text><text x="29" y="88" fill="#fffaf5" font-size="52" font-weight="750" letter-spacing="-1.7">Rol Senin</text>
+<text x="548" y="76" fill="#ffd2a3" font-size="25" font-weight="750" letter-spacing="1.5">PLAY</text>
+</g><path d="M624 74l15-15m-12 0h12v12" fill="none" stroke="#ffd2a3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="1" y="1" width="998" height="124" rx="15" fill="none" stroke="#ffd2a3" stroke-opacity=".46" stroke-width="2"/></svg>

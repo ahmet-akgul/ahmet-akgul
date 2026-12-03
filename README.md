@@ -1,10 +1,16 @@
 # Hi, I’m Ahmet Akgül
 
-![Web apps and browser games, with an animated pixel-art scene](assets/profile-loop.svg)
+![Web apps and browser games, with an animated pixel-art scene](assets/profile-night.svg)
 
 I’m a software engineering student building web apps and browser games. I like turning ideas into prototypes and figuring out how the interface, game logic, and networking fit together.
 
 ## Featured games
+
+[![Play Rol Senin](assets/rol-senin-card.svg)](https://rolsenin.vercel.app/)
+
+[![Play Willowbrook RPG](assets/willowbrook-card.svg)](https://willowbrook-rpg.ametrix.chatgpt.site)
+
+[![Play Gece Serası](assets/gece-serasi-card.svg)](https://gece-serasi-ametrix.ametrix.chatgpt.site)
 
 | Game | What it is | Try it / source |
 | --- | --- | --- |

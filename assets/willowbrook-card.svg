@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="126" viewBox="0 0 1000 126" role="img" aria-labelledby="name">
+<title id="name">Willowbrook RPG — COZY PIXEL-ART RPG</title>
+<defs><linearGradient id="bg"><stop stop-color="#152d2d"/><stop offset="1" stop-color="#28484a"/></linearGradient><clipPath id="clip"><rect x="1" y="1" width="998" height="124" rx="15"/></clipPath></defs>
+<style>
+.spark,.light{animation:glow 2.2s ease-in-out 2}.flap{transform-origin:5px 25px;animation:clap .9s ease .4s 2}
+@keyframes glow{0%,100%{opacity:.42}50%{opacity:.95}} @keyframes clap{0%,100%{transform:rotate(0)}40%{transform:rotate(-17deg)}}
+@media(prefers-reduced-motion:reduce){.spark,.light,.flap{animation:none}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1000" height="126" fill="url(#bg)"/><path d="M685 0h315v126H685Z" fill="#28484a"/>
+<g transform="translate(690 0)"><path d="M0 79h42V65h47V48h43v15h42v-11h27v16h56v17h53v41H0Z" fill="#385945"/><path d="M0 105h89v-9h72v-8h71v13h78v25H0Z" fill="#63804d"/><path d="m131 124 35-39h32l-31 41" fill="#ddbc81"/><path d="M145 56h78v35h-78Z" fill="#ecd19d"/><path d="m132 60 51-38 53 38Z" fill="#bc6b60" stroke="#553742" stroke-width="3"/><path d="M178 68h14v23h-14Z" fill="#8a5c4c"/><path d="M154 65h12v12h-12zm49 0h12v12h-12z" fill="#4d7376"/><path d="M65 42h18v12h13v23H83v13H63V77H51V54h14zm184 16h13v-9h15v9h12v25h-12v11h-15V83h-13Z" fill="#97b56b"/><path d="M71 83v17m197-16v19" stroke="#54453c" stroke-width="5"/><path class="spark" d="M101 50h6v6h-6zm134-28h5v5h-5zm-124 69h6v6h-6z" fill="#f1eea0"/></g>
+<path d="M5 20v84" stroke="#c8ecac" stroke-width="3" stroke-opacity=".74"/>
+<g font-family="ui-sans-serif,system-ui,Arial,sans-serif">
+<text x="31" y="33" fill="#c8ecac" font-size="16" font-weight="750" letter-spacing="2.1">02  /  COZY PIXEL-ART RPG</text><text x="29" y="88" fill="#fffaf5" font-size="52" font-weight="750" letter-spacing="-1.7">Willowbrook RPG</text>
+<text x="548" y="76" fill="#c8ecac" font-size="25" font-weight="750" letter-spacing="1.5">PLAY</text>
+</g><path d="M624 74l15-15m-12 0h12v12" fill="none" stroke="#c8ecac" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="1" y="1" width="998" height="124" rx="15" fill="none" stroke="#c8ecac" stroke-opacity=".46" stroke-width="2"/></svg>
