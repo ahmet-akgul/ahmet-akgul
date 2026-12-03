@@ -1,4 +1,4 @@
-# Hi, I’m ametrix13
+# Hi, I’m Ahmet Akgül
 
 I’m a software engineering student building web apps and browser games. I like turning ideas into prototypes and figuring out how the interface, game logic, and networking fit together.
 
@@ -6,7 +6,7 @@ I’m a software engineering student building web apps and browser games. I like
 
 | Game | What it is | Try it / source |
 | --- | --- | --- |
-| **Rol Senin** | Acting-career simulator with auditions, role offers, on-set decisions, and a filmography. | [Project repository](https://github.com/ametrix13/rol-senin) |
+| **Rol Senin** | Acting-career simulator with auditions, role offers, on-set decisions, and a filmography. | [Project repository](https://github.com/ahmet-akgul/rol-senin) |
 | **Sahne Senin** | Career and life simulation with relationship progression and online social features. | [Play in browser](https://sahne-senin.ametrix.chatgpt.site) |
 | **Willowbrook RPG** | Cozy pixel-art town RPG about exploring the neighborhood, meeting its residents, and building friendships. | [Play in browser](https://willowbrook-rpg.ametrix.chatgpt.site) |
 | **NOVA CITY** | Real-time 3D social world where players can meet using their own avatars. | [Open in browser](https://nova-city-world.ametrix.chatgpt.site) |
@@ -16,8 +16,8 @@ I’m a software engineering student building web apps and browser games. I like
 
 | Project | What’s in the repo |
 | --- | --- |
-| [Monster District Online](https://github.com/ametrix13/monster-district-online) | Early browser action game prototype. The source covers gameplay state and real-time player synchronization using JavaScript, HTML5 Canvas, and MQTT over WebSockets. |
-| [My Projects](https://github.com/ametrix13/my-projects) | A collection of my web and software experiments. |
+| [Monster District Online](https://github.com/ahmet-akgul/monster-district-online) | Early browser action game prototype. The source covers gameplay state and real-time player synchronization using JavaScript, HTML5 Canvas, and MQTT over WebSockets. |
+| [My Projects](https://github.com/ahmet-akgul/my-projects) | A collection of my web and software experiments. |
 
 **Tools I work with:** JavaScript, HTML/CSS, C, C++, and MySQL.
 
