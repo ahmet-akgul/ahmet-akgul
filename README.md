@@ -1,12 +1,14 @@
 # Hi, I’m Ahmet Akgül
 
+![Web apps and browser games, with an animated pixel-art scene](assets/profile-loop.svg)
+
 I’m a software engineering student building web apps and browser games. I like turning ideas into prototypes and figuring out how the interface, game logic, and networking fit together.
 
 ## Featured games
 
 | Game | What it is | Try it / source |
 | --- | --- | --- |
-| **Rol Senin** | Acting-career simulator with auditions, role offers, on-set decisions, and a filmography. | [Project repository](https://github.com/ahmet-akgul/rol-senin) |
+| **Rol Senin** | Acting-career simulator with auditions, role offers, on-set decisions, and a filmography. | [Play in browser](https://rolsenin.vercel.app/) · [Source](https://github.com/ahmet-akgul/rol-senin) |
 | **Sahne Senin** | Career and life simulation with relationship progression and online social features. | [Play in browser](https://sahne-senin.ametrix.chatgpt.site) |
 | **Willowbrook RPG** | Cozy pixel-art town RPG about exploring the neighborhood, meeting its residents, and building friendships. | [Play in browser](https://willowbrook-rpg.ametrix.chatgpt.site) |
 | **NOVA CITY** | Real-time 3D social world where players can meet using their own avatars. | [Open in browser](https://nova-city-world.ametrix.chatgpt.site) |

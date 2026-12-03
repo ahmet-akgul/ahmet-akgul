@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+<title id="title">Web apps and browser games</title>
+<desc id="desc">A calm pixel-art landscape at dusk. A small mint-colored character hops along a terrace under a rising moon.</desc>
+<defs>
+ <linearGradient id="night" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#101525"/><stop offset="1" stop-color="#1b2540"/></linearGradient>
+ <linearGradient id="land" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#33445e"/><stop offset="1" stop-color="#1c2a42"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#a7e6cc"/><stop offset="1" stop-color="#8bc7ec"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#abbbf7" stop-opacity=".35"/><stop offset="1" stop-color="#abbbf7" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#a9c7ff" stroke-opacity=".09"/></pattern>
+ <clipPath id="frame"><rect x="1" y="1" width="998" height="248" rx="18"/></clipPath>
+</defs>
+<style>
+ .hero{animation:hop .92s cubic-bezier(.36,.1,.60,.92) .55s 3 both}
+ .shadow{transform-origin:793px 193px;animation:squash .92s ease .55s 3 both}
+ .orbit{stroke-dasharray:12 6;animation:orbit 4.5s cubic-bezier(.26,.66,.42,1) both}
+ .spark{transform-box:fill-box;transform-origin:center;animation:twinkle 2.1s ease-in-out 2}
+ .late{animation-delay:.31s}
+ .beam{animation:sweep 3.9s ease-out both}
+ @keyframes hop{0%,100%{transform:translate(0,0)}42%{transform:translate(0,-29px)}56%{transform:translate(0,-28px)}}
+ @keyframes squash{0%,100%{transform:scaleX(1);opacity:.66}45%{transform:scaleX(.58);opacity:.30}}
+ @keyframes orbit{from{stroke-dashoffset:76}to{stroke-dashoffset:0}}
+ @keyframes twinkle{0%,100%{opacity:.9;transform:scale(1)}50%{opacity:.45;transform:scale(.75)}}
+ @keyframes sweep{0%{transform:translateX(-118px);opacity:0}30%{opacity:.5}94%,100%{transform:translateX(580px);opacity:0}}
+ @media(prefers-reduced-motion:reduce){.hero,.shadow,.orbit,.spark,.beam{animation:none}.beam{display:none}}
+</style>
+<g clip-path="url(#frame)">
+ <rect width="1000" height="250" fill="url(#night)"/>
+ <rect x="598" width="402" height="250" fill="url(#grid)"/>
+ <path d="M596 26v198" stroke="#5b7598" stroke-opacity=".48"/>
+ <path d="M46 35h23m-23 180h23M928 35h25m-25 180h25" stroke="#7193b1" stroke-opacity=".50" stroke-width="2"/>
+ <g font-family="ui-sans-serif,system-ui,Arial,sans-serif">
+  <text x="52" y="68" fill="#9ce5d2" font-size="17" font-weight="700" letter-spacing="3.3">SOFTWARE ENGINEERING</text>
+  <text x="48" y="132" fill="#f3f5ff" font-size="58" font-weight="750" letter-spacing="-2.5">Web apps &amp;</text>
+  <text x="48" y="192" fill="url(#accent)" font-size="58" font-weight="750" letter-spacing="-2.5">browser games.</text>
+ </g>
+ <path class="beam" d="M47 215h82" stroke="#abeaff" stroke-width="2" opacity="0"/>
+ <circle cx="850" cy="94" r="115" fill="url(#halo)"/>
+ <ellipse class="orbit" cx="849" cy="94" rx="83" ry="60" transform="rotate(-22 849 94)" fill="none" stroke="#88a8da" stroke-opacity=".5" stroke-width="1.5"/>
+ <circle cx="849" cy="94" r="40" fill="#aab9e5"/>
+ <path d="M866 57a40 40 0 0 1-51 58a40 40 0 1 0 51-58Z" fill="#8297ce"/>
+ <path d="M829 82h11v5h-11zm23 16h10v5h-10zm-18 17h8v4h-8z" fill="#91a2d4"/>
+ <g fill="#a9dbef">
+  <path class="spark" d="M694 61h3v7h7v3h-7v7h-3v-7h-7v-3h7Z"/>
+  <path class="spark late" d="M918 57h3v5h5v3h-5v5h-3v-5h-5v-3h5Z"/>
+  <path class="spark" d="M942 115h2v5h5v2h-5v5h-2v-5h-5v-2h5Z"/>
+  <path d="M736 110h3v3h-3zm29-63h3v3h-3zm127 97h3v3h-3zm67-53h3v3h-3zm-330 37h3v3h-3z" opacity=".8"/>
+ </g>
+ <path d="M610 192h49v-14h28v-11h39v-10h40v15h35v-10h34v-12h25v11h38v20h38v-11h64v80H610Z" fill="#24324d"/>
+ <path d="M611 216h51v-13h52v-10h29v-7h95v7h27v10h48v13h87v34H611Z" fill="url(#land)"/>
+ <path d="M675 203h39v-10h29v-7h95v7h27v10h35" fill="none" stroke="#79aeb9" stroke-opacity=".58" stroke-width="2"/>
+ <path d="M703 219h14m14 7h27m82-9h19m15 13h11m-235-3h17m256 4h26" stroke="#80a1c8" stroke-opacity=".38" stroke-width="2"/>
+ <ellipse class="shadow" cx="793" cy="193" rx="27" ry="4" fill="#101825" opacity=".66"/>
+ <g class="hero" shape-rendering="crispEdges">
+  <path d="M776 146h7v-7h23v7h7v28h-5v11h-8v-9h-11v9h-8v-11h-5Z" fill="#131d2b"/>
+  <path d="M781 148h6v-5h16v5h6v21h-6v8h-4v-7h-11v7h-4v-8h-3Z" fill="#a6e8cd"/>
+  <path d="M784 151h23v12h-23Z" fill="#263650"/>
+  <path d="M788 154h4v5h-4zm11 0h4v5h-4z" fill="#c6fbdf"/>
+  <path d="M788 164h11v3h-11Z" fill="#66bca4"/>
+  <path d="M777 157h-3v8h3zm35 0h3v8h-3z" fill="#6abad6"/>
+ </g>
+</g>
+<rect x="1" y="1" width="998" height="248" rx="18" fill="none" stroke="#4e617f" stroke-width="2"/>
+</svg>
