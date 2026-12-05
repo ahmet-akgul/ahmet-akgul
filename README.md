@@ -1,33 +1,52 @@
 # Hi, I’m Ahmet Akgül
 
-![Web apps and browser games, with an animated pixel-art scene](assets/profile-night.svg)
+I’m a software engineering student building browser games and web apps. I enjoy turning rules into interactions people can try, from a branching conversation to an audition that changes a character’s career.
 
-I’m a software engineering student building web apps and browser games. I like turning ideas into prototypes and figuring out how the interface, game logic, and networking fit together.
+**Open to Summer 2027 software engineering internships** in web development and interactive applications.
 
-## Featured games
+![A small pixel-art character hops across a city rooftop at night](assets/profile-night.svg)
 
-[![Play Rol Senin](assets/rol-senin-scene.svg)](https://rolsenin.vercel.app/)
+## Selected projects
 
-[![Play Willowbrook RPG](assets/willowbrook-scene.svg)](https://willowbrook-rpg.ametrix.chatgpt.site)
+### 01. Rol Senin
 
-[![Play Gece Serası](assets/gece-serasi-scene.svg)](https://gece-serasi-ametrix.ametrix.chatgpt.site)
+[![Play Rol Senin, the acting-career simulation](assets/catalog-rol-senin.svg)](https://rolsenin.vercel.app/)
 
-| Game | What it is | Try it / source |
-| --- | --- | --- |
-| **Rol Senin** | Acting-career simulator with auditions, role offers, on-set decisions, and a filmography. | [Play in browser](https://rolsenin.vercel.app/) · [Source](https://github.com/ahmet-akgul/rol-senin) |
-| **Sahne Senin** | Career and life simulation with relationship progression and online social features. | [Play in browser](https://sahne-senin.ametrix.chatgpt.site) |
-| **Willowbrook RPG** | Cozy pixel-art town RPG about exploring the neighborhood, meeting its residents, and building friendships. | [Play in browser](https://willowbrook-rpg.ametrix.chatgpt.site) |
-| **NOVA CITY** | Real-time 3D social world where players can meet using their own avatars. | [Open in browser](https://nova-city-world.ametrix.chatgpt.site) |
-| **Gece Serası** | Browser tower-defense game with unlockable plants and waves of enemies. | [Play in browser](https://gece-serasi-ametrix.ametrix.chatgpt.site) |
+A Turkish-language acting simulation: audition for roles, make on-set decisions, and build a filmography.
 
-## Other projects
+- **Under the hood:** Audition outcomes update reputation, energy, money, and film credits. On-set choices can lead to different career events.
+- **Try:** Start a career and go straight to the first audition with **İlk seçmeye geç**.
 
-| Project | What’s in the repo |
-| --- | --- |
-| **Instrix** ([Live demo](https://ahmet-akgul.github.io/instrix/) · [Source](https://github.com/ahmet-akgul/instrix)) | Turkish-language social feed demo with post permalinks, profile browsing, and browser-local likes, saves, and comments. |
-| [Monster District Online](https://github.com/ahmet-akgul/monster-district-online) | Early browser action game prototype. The source covers gameplay state and real-time player synchronization using JavaScript, HTML5 Canvas, and MQTT over WebSockets. |
-| [My Projects](https://github.com/ahmet-akgul/my-projects) | A collection of my web and software experiments. |
+**[Play the live game](https://rolsenin.vercel.app/)** · [Source and offline demo](https://github.com/ahmet-akgul/rol-senin)
 
-**Tools I work with:** JavaScript, HTML/CSS, C, C++, and MySQL.
+### 02. Willowbrook RPG
 
-**Open to Summer 2027 software engineering internships**, especially in web development and interactive applications.
+[![Play Willowbrook RPG, the pixel-art town game](assets/catalog-willowbrook.svg)](https://willowbrook-rpg.ametrix.chatgpt.site/)
+
+A pixel-art town RPG built around getting to know neighbors and making choices in short, character-driven quests.
+
+- **Under the hood:** A Canvas 2D world with connected maps, collision checks, daily NPC schedules, branching dialogue, and browser-local saves.
+- **Try:** Head to the town square and talk to a neighbor. The game supports keyboard and touch, in Turkish or English.
+
+**[Play the live game](https://willowbrook-rpg.ametrix.chatgpt.site/)** · [Source and standalone snapshot](https://github.com/ahmet-akgul/willowbrook-rpg)
+
+### 03. Instrix
+
+[![Try Instrix, the Turkish-language social feed demo](assets/catalog-instrix.svg)](https://ahmet-akgul.github.io/instrix/)
+
+A Turkish-language social feed with browsable profiles, image carousels, and shareable post links.
+
+- **Under the hood:** Posting a comment updates the count and preview without reloading the feed or resetting the carousel. Direct post links open the detail panel.
+- **Try:** Open a profile, select a post, and add a comment. The portfolio demo uses fictional accounts and stores interactions in the browser; no login or live database is required.
+
+**[Open the browser demo](https://ahmet-akgul.github.io/instrix/)** · [Source and browser tests](https://github.com/ahmet-akgul/instrix)
+
+## More projects
+
+- **[Monster District Online](https://github.com/ahmet-akgul/monster-district-online)** · Early prototype source, not a packaged demo. Remote player state is synchronized with MQTT over WebSockets.
+- **[Gece Serası](https://gece-serasi-ametrix.ametrix.chatgpt.site/)** · Browser tower defense with unlockable plants and incoming enemy waves.
+- **[Sahne Senin](https://sahne-senin.ametrix.chatgpt.site/)** · Career and life simulation with relationship progression and online social features.
+- **[NOVA CITY](https://nova-city-world.ametrix.chatgpt.site/)** · Experimental real-time 3D social world.
+- **[My Projects](https://github.com/ahmet-akgul/my-projects)** · A collection of earlier web experiments.
+
+**Tools I work with:** JavaScript, HTML/CSS, C, C++, and MySQL. The Willowbrook snapshot also uses TypeScript and Canvas 2D.

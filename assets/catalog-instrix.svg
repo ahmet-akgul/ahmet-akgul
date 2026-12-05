@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="116" viewBox="0 0 640 116" role="img" aria-labelledby="title description">
+<title id="title">Instrix</title><desc id="description">Open → comment → share</desc>
+<defs><linearGradient id="wash" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#25243e"/><stop offset="1" stop-color="#161926"/></linearGradient><pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0V17" stroke="#dbc9ff" stroke-opacity=".08" fill="none"/></pattern></defs>
+<style>.active{animation:lit 1250ms ease-in-out 340ms 2 alternate}@keyframes lit{50%{opacity:.42}}@media(prefers-reduced-motion:reduce){.active{animation:none}}</style>
+<rect x="1" y="1" width="638" height="114" rx="12" fill="url(#wash)" stroke="#dbc9ff" stroke-opacity=".24"/>
+<rect x="13" y="12" width="139" height="92" rx="8" fill="url(#grid)" stroke="#dbc9ff" stroke-opacity=".14"/>
+<g transform="translate(44 17)"><rect x="5" y="2" width="76" height="84" rx="11" fill="#202032" stroke="#bca9f0" stroke-width="1.45"/><circle cx="19" cy="15" r="4" fill="#cfa8fc"/><path d="M29 15h28" stroke="#7b7198" stroke-width="2"/><rect x="15" y="24" width="56" height="32" rx="4" fill="#604a7b"/><path d="M17 53l17-15 12 9 10-6 13 12" fill="#9480aa"/><circle cx="57" cy="34" r="5" fill="#f3c6b3"/><path d="M18 65h9v7h-5l-4 3z" fill="none" stroke="#e9ddf9" stroke-width="1.5"/><path d="M32 68h24m-24 6h13" stroke="#85749a" stroke-width="2"/><circle class="active" cx="70" cy="8" r="5" fill="#c8f0bf"/></g>
+<text x="174" y="32" fill="#dbc9ff" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" letter-spacing="2">03 / THE FEED</text>
+<text x="173" y="67" fill="#f7f5fa" font-family="system-ui,Segoe UI,sans-serif" font-weight="700" font-size="27">Instrix</text>
+<text x="174" y="89" fill="#efe9f2" font-family="system-ui,Segoe UI,sans-serif" font-size="13">Open → comment → share</text>
+<path d="M586 58h20m-7-7 7 7-7 7" fill="none" stroke="#dbc9ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
