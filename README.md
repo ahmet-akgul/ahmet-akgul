@@ -24,7 +24,7 @@ I’m a software engineering student building web apps and browser games. I like
 
 | Project | What’s in the repo |
 | --- | --- |
-| [Instrix](https://github.com/ahmet-akgul/instrix) | Turkish-language social feed demo with post permalinks, profile browsing, and browser-local likes, saves, and comments. |
+| **Instrix** ([Live demo](https://ahmet-akgul.github.io/instrix/) · [Source](https://github.com/ahmet-akgul/instrix)) | Turkish-language social feed demo with post permalinks, profile browsing, and browser-local likes, saves, and comments. |
 | [Monster District Online](https://github.com/ahmet-akgul/monster-district-online) | Early browser action game prototype. The source covers gameplay state and real-time player synchronization using JavaScript, HTML5 Canvas, and MQTT over WebSockets. |
 | [My Projects](https://github.com/ahmet-akgul/my-projects) | A collection of my web and software experiments. |
 
