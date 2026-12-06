@@ -2,6 +2,8 @@
 
 I’m a software engineering student building browser games and web apps. **Open to Summer 2027 software engineering internships.**
 
+<img src="assets/profile-night.svg" width="420" alt="A small pixel-art character hops across a city rooftop at night">
+
 ## Selected projects
 
 ### Rol Senin
