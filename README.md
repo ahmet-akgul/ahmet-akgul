@@ -1,45 +1,32 @@
 # Hi, I’m Ahmet Akgül
 
-I’m a software engineering student building browser games and web apps. I enjoy turning rules into interactions people can try, from a branching conversation to an audition that changes a character’s career.
-
-**Open to Summer 2027 software engineering internships** in web development and interactive applications.
-
-![A small pixel-art character hops across a city rooftop at night](assets/profile-night.svg)
+I’m a software engineering student building browser games and web apps. **Open to Summer 2027 software engineering internships.**
 
 ## Selected projects
 
-### 01. Rol Senin
+### Rol Senin
 
-[![Play Rol Senin, the acting-career simulation](assets/catalog-rol-senin.svg)](https://rolsenin.vercel.app/)
+[![Rol Senin: an audition scene with three line deliveries, shown in the 35 mm web preview](assets/work-rol-senin.webp)](https://rolsenin.vercel.app/)
 
-A Turkish-language acting simulation: audition for roles, make on-set decisions, and build a filmography.
+An acting-career sim where auditions and on-set choices shape your filmography. The live game supports Turkish and English.
 
-- **Under the hood:** Audition outcomes update reputation, energy, money, and film credits. On-set choices can lead to different career events.
-- **Try:** Start a career and go straight to the first audition with **İlk seçmeye geç**.
+**[Play the web game](https://rolsenin.vercel.app/)** · [Source and offline demo](https://github.com/ahmet-akgul/rol-senin)
 
-**[Play the live game](https://rolsenin.vercel.app/)** · [Source and offline demo](https://github.com/ahmet-akgul/rol-senin)
+### Willowbrook RPG
 
-### 02. Willowbrook RPG
+[![Willowbrook RPG: characters walking past storefronts in the pixel-art town](assets/work-willowbrook.webp)](https://willowbrook-rpg.ametrix.chatgpt.site/)
 
-[![Play Willowbrook RPG, the pixel-art town game](assets/catalog-willowbrook.svg)](https://willowbrook-rpg.ametrix.chatgpt.site/)
+A Canvas 2D town RPG with daily NPC routines, branching quests, and a journal that remembers your choices.
 
-A pixel-art town RPG built around getting to know neighbors and making choices in short, character-driven quests.
+**[Play the web game](https://willowbrook-rpg.ametrix.chatgpt.site/)** · [Source and standalone snapshot](https://github.com/ahmet-akgul/willowbrook-rpg)
 
-- **Under the hood:** A Canvas 2D world with connected maps, collision checks, daily NPC schedules, branching dialogue, and browser-local saves.
-- **Try:** Head to the town square and talk to a neighbor. The game supports keyboard and touch, in Turkish or English.
+### Instrix
 
-**[Play the live game](https://willowbrook-rpg.ametrix.chatgpt.site/)** · [Source and standalone snapshot](https://github.com/ahmet-akgul/willowbrook-rpg)
+[![Instrix portfolio demo: a sample social feed with a carousel post and fictional profiles](assets/work-instrix.webp)](https://ahmet-akgul.github.io/instrix/)
 
-### 03. Instrix
+A social-feed demo with shareable post links and comments that update without reloading. The accounts are fictional, and there’s no login.
 
-[![Try Instrix, the Turkish-language social feed demo](assets/catalog-instrix.svg)](https://ahmet-akgul.github.io/instrix/)
-
-A Turkish-language social feed with browsable profiles, image carousels, and shareable post links.
-
-- **Under the hood:** Posting a comment updates the count and preview without reloading the feed or resetting the carousel. Direct post links open the detail panel.
-- **Try:** Open a profile, select a post, and add a comment. The portfolio demo uses fictional accounts and stores interactions in the browser; no login or live database is required.
-
-**[Open the browser demo](https://ahmet-akgul.github.io/instrix/)** · [Source and browser tests](https://github.com/ahmet-akgul/instrix)
+**[Try the browser demo](https://ahmet-akgul.github.io/instrix/)** · [Source and browser tests](https://github.com/ahmet-akgul/instrix)
 
 ## More projects
 
